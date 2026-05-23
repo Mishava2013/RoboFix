@@ -1,0 +1,15 @@
+{
+  "name": "robofix",
+  "version": "2.7.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "node scripts/lint.js",
+    "test": "node --test src/lib/__tests__/billingConfig.test.js src/lib/__tests__/orderRules.test.js src/lib/__tests__/notificationRules.test.js src/lib/__tests__/healthScore.test.js src/lib/__tests__/diagnosticRules.test.js src/lib/__tests__/guardianRules.test.js src/lib/__tests__/adminGuards.test.js src/lib/__tests__/env.test.js src/lib/__tests__/stripeClient.test.js src/lib/__tests__/emailClient.test.js src/services/__tests__/billingService.test.js src/services/__tests__/subscriptionService.test.js src/services/__tests__/partsCatalogService.test.js src/services/__tests__/orderService.test.js src/services/__tests__/autoOrderService.test.js src/services/__tests__/notificationService.test.js src/services/__tests__/reminderSchedulerService.test.js src/services/__tests__/diagnosticsEngineService.test.js src/services/__tests__/scanTrendService.test.js src/services/__tests__/guardianService.test.js src/services/__tests__/approvalService.test.js src/services/__tests__/accountService.test.js src/services/__tests__/supportService.test.js src/services/__tests__/adminService.test.js src/services/__tests__/emailDeliveryService.test.js",
+    "typecheck": "node scripts/typecheck.js"
+  },
+  "dependencies": {
+    "resend": "^4.6.0",
+    "stripe": "^18.3.0"
+  }
+}
